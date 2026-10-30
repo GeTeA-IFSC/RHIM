@@ -1,0 +1,7 @@
+# Local CAD and editor working files
+*.pdsbak
+*.workspace.xml
+*.skb
+*.log
+.DS_Store
+Thumbs.db
