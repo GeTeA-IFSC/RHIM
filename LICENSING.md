@@ -1,18 +1,44 @@
-# Licensing status — review draft
+# \# RHIM licensing
 
-No new license is assigned by this preparation package. Public availability alone is not a substitute for explicit reuse terms. Preserve any existing notices and third-party conditions.
+# 
 
-Decisions required from the rights holders:
+# \## Hardware
 
-- Hardware: select and approve an appropriate open hardware license.
-- Firmware: select and approve a software license compatible with incorporated dependencies.
-- Documentation and original illustrations: select and approve documentation reuse terms.
-- Confirm authors, contributors and institutional ownership before writing copyright notices.
+# Original RHIM hardware design sources, including PCB designs,
 
-## Detected attribution
+# schematics and manufacturing files in hardware/, are licensed
 
-An inspected `AD5933.h` header credits **Il-Taek Kwon** as author and **Adetunji Dahunsi** for modifications. Credit text is not itself evidence of license permission. Locate the original upstream version and its applicable license, then review all bundled copies and modifications before public release.
+# under CERN-OHL-W-2.0.
 
-Firmware sketches also reference `X9C10X.h`, `SD.h`, `SPI.h` and `Wire.h`; exact library providers, versions, inclusion and licenses must be established. This is a preliminary dependency list, not a completed license audit.
+# 
 
-Legacy collections and datasheet/reference folders remain in the original archive and are not included in this prepared distribution. No permission judgment is implied by their deferral.
+# Source location: https://github.com/GeTeA-IFSC/RHIM
+
+# 
+
+# Full license text: LICENSES/CERN-OHL-W-2.0.txt
+
+# 
+
+# \## Firmware
+
+# Original RHIM firmware is licensed under the MIT License.
+
+# 
+
+# Full license text: LICENSES/MIT.txt
+
+# 
+
+# Third-party libraries and software retain their respective
+
+# copyright notices and licenses. They are not relicensed by
+
+# this declaration.
+
+# 
+
+# \## Other materials
+
+# No blanket license is assigned here to other repository materials.
+
