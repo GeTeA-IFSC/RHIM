@@ -1,0 +1,29 @@
+LABCENTER PROTEUS PICK AND PLACE FILE
+=====================================
+
+Component positions for multi4067Board-V1.pdsprj
+
+Fields: Part ID, Value, Package, Layer, Rotation, Mid X, Mid Y
+Units:  Rotation - degrees, X, Y  - mm
+Notes:  The X, Y value is the centre of package as drawn in ARES.
+        The origin for these values is the Output Origin.
+        The values are a guide only and must be checked manually when
+        setting up automatic insertion equipment.
+
+"J7","ARDUINO-DIL36","ARDUINO-DIL36",TOP,-90,44.45,2.54
+"J6","ARDUINO-SIL8","ARDUINO-SIL8",TOP,0,32.004,-24.13
+"J3","ARDUINO-SIL8","ARDUINO-SIL8",TOP,0,8.89,-24.13
+"J4","ARDUINO-SIL8","ARDUINO-SIL8",TOP,0,-13.97,-24.13
+"J5","ARDUINO-SIL8","ARDUINO-SIL8",TOP,0,26.67,24.13
+"J1","ARDUINO-SIL8","ARDUINO-SIL8",TOP,0,3.81,24.13
+"J2","ARDUINO-SIL10","ARDUINO-SIL10",TOP,0,-20.574,24.13
+"J8","71918-116LF","CON16_2X8_USZ_FCI",TOP,-90,-45.085,0.381
+"U1","74HC4067","SSOP24",TOP,0,-20.428,11.247
+"U2","74HC4067","SSOP24",TOP,0,-20.428,-9.581
+"U3","74HC4067","SSOP24",TOP,0,15.64,11.247
+"U4","74HC4067","SSOP24",TOP,0,15.528,-9.581
+"J10","CONN-SIL5","CONN-SIL5",TOP,-270,38.1,-2.032
+"C1","100n","0805",TOP,-270,-25.3238,17.0942
+"C2","100n","0805",TOP,-270,-24.8412,-2.8448
+"C3","100n","0805",TOP,-270,10.922,16.8148
+"C4","100n","0805",TOP,-270,10.7442,-3.6068

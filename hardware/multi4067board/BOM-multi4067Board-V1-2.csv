@@ -1,0 +1,8 @@
+Category,Quantity,References,Value,LCSC Part #,Footprint
+Capacitors,4,"C1,C2,C3,C4",100n,C710459,0805
+Integrated Circuits,4,"U1,U2,U3,U4",74HC4067,C98457,SSOP24
+Miscellaneous,5,"J1,J3,J4,J5,J6",ARDUINO-SIL8,,ARDUINO-SIL8
+Miscellaneous,1,J2,ARDUINO-SIL10,,ARDUINO-SIL10
+Miscellaneous,1,J7,ARDUINO-DIL36,,ARDUINO-DIL36
+Miscellaneous,1,J8,71918-116LF,,CON16_2X8_USZ_FCI
+Miscellaneous,1,J10,CONN-SIL5,,CONN-SIL5
