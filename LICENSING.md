@@ -16,7 +16,7 @@
 
 # 
 
-# Full license text: LICENSES/CERN-OHL-W-2.0.txt
+# Full license text: licenses/CERN-OHL-W-2.0.txt
 
 # 
 
@@ -26,7 +26,7 @@
 
 # 
 
-# Full license text: LICENSES/MIT.txt
+# Full license text: licenses/MIT.txt
 
 # 
 
